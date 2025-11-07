@@ -19,17 +19,45 @@
         </nav>
     </header>
     <main>
-        <section>
+        <section id="sobre-mi">
             <h2>Sobre Mí</h2>
             <p>Esta es una breve descripción sobre mí.</p>
-            <article>
-                <h3>Mis Hobbies</h3>
-                <ul>
-                    <li>Leer</li>
-                    <li>Viajar</li>
-                    <li>Programar</li>
-                </ul>
-            </article>
+            <p>Soy una persona apasionada por el aprendizaje y la tecnología. Me gusta explorar nuevas ideas y compartir conocimientos.</p>
+        </section>
+        
+        <section id="hobbies">
+            <h2>Mis Hobbies</h2>
+            <p>Disfruto de varias actividades en mi tiempo libre.</p>
+            <ul>
+                <li><strong>Leer:</strong> Me encanta sumergirme en buenos libros</li>
+                <li><strong>Viajar:</strong> Explorar nuevos lugares y culturas</li>
+                <li><strong>Programar:</strong> Crear soluciones tecnológicas innovadoras</li>
+            </ul>
+            <figure>
+                <img src="hobby1.jpg" alt="Imagen de mi hobby 1">
+                <figcaption>Descripción del hobby 1</figcaption>
+            </figure>
+            <figure>
+                <img src="hobby2.jpg" alt="Imagen de mi hobby 2">
+                <figcaption>Descripción del hobby 2</figcaption>
+            </figure>
+        </section>
+        
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>¿Quieres ponerte en contacto conmigo? ¡Envíame un mensaje!</p>
+            <form action="#" method="post">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+                
+                <button type="submit">Enviar</button>
+            </form>
         </section>
     </main>
     <footer>
